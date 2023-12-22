@@ -1,0 +1,1 @@
+The wiki with information about the core mod
